@@ -6,6 +6,24 @@ Each identifier stays attached to its statement as themes and reading orders cha
 
 Participants can adopt, qualify, explore, disagree with or leave unanswered any statement. Each recorded response refers to its exact statement version and the participant's context. Assent is recorded only when the participant expressly gives it.
 
+## Proposed foundational core
+
+The following commitments form a proposed foundation for peaceful coexistence and meaningful agency. The seven guiding commitments organize the full registry into broad themes; the foundational core identifies particular propositions within those themes.
+
+| Identifier | Commitment |
+| --- | --- |
+| [AC-001](#ac-001) | Inherent dignity |
+| [AC-003](#ac-003) | Respect for persons |
+| [AC-016](#ac-016) | Respect for others' agency |
+| [AC-018](#ac-018) | Consent, reciprocity and commitments |
+| [AC-026](#ac-026) | Openness to correction |
+| [AC-033](#ac-033) | Learning, repair and development |
+| [AC-040](#ac-040) | Accountability for power |
+
+These foundations are offered for independent consideration, qualification and revision. Their designation expresses the role proposed for them; it does not require a universal declaration of assent or agreement with the whole program. Freedom to disagree does not remove accountability for harm or legitimate commitments.
+
+In this registry draft, the `safeguard` role identifies this foundational selection. Each entry below makes that designation explicit alongside its other metadata. The [essay](../essay.md#a-proposed-foundational-core) explains the selection in Section 5.
+
 ## Dignity and individuality
 
 Honor the dignity and individuality of every person.
@@ -16,7 +34,7 @@ Honor the dignity and individuality of every person.
 
 Every human being possesses inherent dignity, which is not contingent upon capability, productivity, belief, status, conformity or human weakness.
 
-*Commitment. Safeguard. Version 1.*
+*Commitment. Foundational core (safeguard). Version 1.*
 
 Topics — dignity, equal worth. Scope — people.
 
@@ -36,7 +54,7 @@ Topics — individuality, diversity. Scope — people, communities.
 
 No individual exists merely as an instrument for the purposes of another.
 
-*Commitment. Safeguard. Version 1.*
+*Commitment. Foundational core (safeguard). Version 1.*
 
 Topics — dignity, non-domination. Scope — people, institutions.
 
@@ -176,7 +194,7 @@ Cooperate across differences, with consent and respect.
 
 The exercise of agency should respect the legitimate agency of others.
 
-*Commitment. Safeguard. Version 1.*
+*Commitment. Foundational core (safeguard). Version 1.*
 
 Topics — agency, reciprocity. Scope — people, institutions.
 
@@ -196,7 +214,7 @@ Topics — flourishing, care, decision-making. Scope — people, institutions.
 
 Cooperation should respect consent, reciprocity and legitimate commitments.
 
-*Commitment. Safeguard. Version 1.*
+*Commitment. Foundational core (safeguard). Version 1.*
 
 Topics — consent, reciprocity, commitments. Scope — cooperative arrangements.
 
@@ -280,7 +298,7 @@ Seek truth and remain open to correction.
 
 Beliefs and decisions should remain open to correction through reason, evidence and experience.
 
-*Commitment. Safeguard. Version 1.*
+*Commitment. Foundational core (safeguard). Version 1.*
 
 Topics — correction, reason, evidence. Scope — people, institutions.
 
@@ -354,7 +372,7 @@ Meet human fallibility with compassion, accountability and repair.
 
 Individuals should have opportunities to learn from mistakes, repair harm and develop healthier patterns of behavior.
 
-*Commitment. Safeguard. Version 1.*
+*Commitment. Foundational core (safeguard). Version 1.*
 
 Topics — learning, repair, behavior change. Scope — people, institutions.
 
@@ -428,7 +446,7 @@ Topics — access, resources, capabilities. Scope — people, institutions.
 
 The exercise of power should be accompanied by accountability.
 
-*Commitment. Safeguard. Version 1.*
+*Commitment. Foundational core (safeguard). Version 1.*
 
 Topics — power, accountability. Scope — people, institutions.
 

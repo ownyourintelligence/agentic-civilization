@@ -171,6 +171,12 @@ def render_csv(registry):
 
 def render_appendix(registry):
     statements = {statement["id"]: statement for statement in registry["statements"]}
+    # In this registry, the safeguard role identifies the proposed foundational
+    # core. Keep membership in statements.json rather than a second list of IDs.
+    foundational = [
+        statement for statement in registry["statements"]
+        if "safeguard" in statement["roles"]
+    ]
     paragraphs = [
         "# Appendix C. Proposition registry",
         f"Collection `{registry['registryVersion']}` contains {len(statements)} statements.",
@@ -181,10 +187,29 @@ def render_appendix(registry):
         "Each recorded response refers to its exact statement version and the participant's context. "
         "Assent is recorded only when the participant expressly gives it.",
     ]
+    if foundational:
+        paragraphs.extend([
+            "## Proposed foundational core",
+            "The following commitments form a proposed foundation for "
+            "peaceful coexistence and meaningful agency. The seven guiding commitments "
+            "organize the full registry into broad themes; the foundational core identifies "
+            "particular propositions within those themes.",
+            "| Identifier | Commitment |\n| --- | --- |\n" + "\n".join(
+                f"| [{statement['id']}](#{statement['id'].lower()}) | {statement['title']} |"
+                for statement in foundational
+            ),
+            "These foundations are offered for independent consideration, qualification and "
+            "revision. Their designation expresses the role proposed for them; it does not "
+            "require a universal declaration of assent or agreement with the whole program. "
+            "Freedom to disagree does not remove accountability for harm or legitimate commitments.",
+            "In this registry draft, the `safeguard` role identifies this foundational selection. "
+            "Each entry below makes that designation explicit alongside its other metadata. "
+            "The [essay](../essay.md#a-proposed-foundational-core) explains the selection in Section 5.",
+        ])
     role_labels = {
         "commitment": "Commitment", "working_premise": "Working premise",
         "hypothesis": "Hypothesis", "conceptual_framework": "Conceptual framework",
-        "safeguard": "Safeguard", "service_obligation": "Service obligation",
+        "safeguard": "Foundational core (safeguard)", "service_obligation": "Service obligation",
     }
     for theme in registry["themes"]:
         paragraphs.append(f"## {theme['label']}")

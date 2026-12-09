@@ -20,7 +20,7 @@ We invite readers to critique the propositions, pilot the tools in their organiz
 
 ## How to read this document
 
-The introduction states three central principles. Section 5 develops seven themes, each expressed as a guiding commitment, and a charter of twelve commitments in three groups of four. Appendix C contains the full registry of 53 detailed propositions, with readable type labels and tags for exploring them by different questions and interests. Readers can begin at the level that helps them and examine each statement independently.
+The introduction states three central principles. Section 5 develops seven themes, each expressed as a guiding commitment, and a charter of twelve commitments in three groups of four. It also identifies seven specific propositions as a proposed foundational core for peaceful coexistence and agency. Appendix C contains the full registry of 53 detailed propositions, with readable type labels and tags for exploring them by different questions and interests. Readers can begin at the level that helps them and examine each statement independently.
 
 Commitments express values people may adopt, qualify or challenge. Working premises describe assumptions used in the argument; hypotheses invite testing; the agency framework offers concepts for examining human capabilities. Protocols and design guidance propose ways to put commitments into practice. Figures and examples illustrate ideas. Each statement needs reasoning appropriate to its kind and role. Shared principles leave room for different interpretations, hypotheses and implementations. Sections 11 and 12 describe the program of work and how its claims can be examined.
 
@@ -148,9 +148,27 @@ Independent agents encounter different evidence, develop different models and di
 
 Separate sources of inspiration from independently articulated propositions, supporting reasoning and evidence, and practical implementation. Personal religious motivations can be acknowledged in separate reflections without becoming prerequisites for participation. The program welcomes people of all faiths and none.
 
+## A proposed foundational core
+
+Within the full registry, seven propositions form a proposed foundation for peaceful coexistence and meaningful agency. They are specific normative commitments, selected for the protections they offer to people and their capacity to live and act together.
+
+| Identifier | Commitment | Statement |
+| --- | --- | --- |
+| **AC-001** | Inherent dignity | Every human being possesses inherent dignity, which is not contingent upon capability, productivity, belief, status, conformity or human weakness. |
+| **AC-003** | Respect for persons | No individual exists merely as an instrument for the purposes of another. |
+| **AC-016** | Respect for others' agency | The exercise of agency should respect the legitimate agency of others. |
+| **AC-018** | Consent, reciprocity and commitments | Cooperation should respect consent, reciprocity and legitimate commitments. |
+| **AC-026** | Openness to correction | Beliefs and decisions should remain open to correction through reason, evidence and experience. |
+| **AC-033** | Learning, repair and development | Individuals should have opportunities to learn from mistakes, repair harm and develop healthier patterns of behavior. |
+| **AC-040** | Accountability for power | The exercise of power should be accompanied by accountability. |
+
+The **foundational core** identifies seven particular propositions. The **seven guiding commitments** below organize all 53 propositions into broad themes. A foundational statement can relate to several themes, and its identifier and wording remain the same wherever it is discussed. The core statements are marked explicitly in Appendix C and in the [readable registry](registry/appendix.md#proposed-foundational-core).
+
+These foundations are offered for independent consideration, qualification and revision. Their designation expresses the role we propose for them; it does not require a universal declaration of assent or agreement with the whole program. Freedom to disagree does not remove accountability for harm or legitimate commitments.
+
 ## Seven guiding commitments
 
-The seven commitments express the program's main themes. The three principles offer a concise introduction, these seven commitments organize the conversation, and the twelve-part charter below provides a fuller public expression. Appendix C contains the 53 detailed propositions and their different kinds and roles. Each level offers wording people can consider independently. Agreement with a summary does not imply agreement with every associated proposition.
+The seven guiding commitments express the program's main themes and provide a reading order across all 53 propositions. The three principles offer a concise introduction, these seven commitments organize the conversation, and the twelve-part charter below provides a fuller public expression. Appendix C contains the 53 detailed propositions and their different kinds and roles. Each level offers wording people can consider independently. Agreement with a summary does not imply agreement with every associated proposition.
 
 ### 1\. Honor the dignity and individuality of every person
 
@@ -450,6 +468,8 @@ Open questions include how to measure agency across contexts without reducing pe
 
 This appendix contains 53 statements arranged under seven themes. Each statement has a stable identifier and its own version. The themes provide a reading order that can change as the program develops.
 
+**Foundational core.** AC-001, AC-003, AC-016, AC-018, AC-026, AC-033 and AC-040 are the seven specific commitments proposed in Section 5 as a foundation for peaceful coexistence and meaningful agency. They are marked **foundational core** below and carry the `safeguard` role in the source registry. This designation is separate from the seven thematic groupings and does not imply universal agreement or participant assent.
+
 Commitments express values. Working premises are descriptive claims used in the argument and open to examination. Hypotheses invite empirical inquiry. The conceptual framework identifies dimensions through which agency can be considered. Draft 1 contains 31 normative commitments, 21 descriptive statements and one conceptual statement.
 
 Each statement below is version 1\. Participants can adopt, qualify, explore, disagree with or leave unanswered any statement. A recorded response belongs to the exact statement version and the context its author specifies. Assent is recorded only when the participant expressly gives it. This is the identified Draft 1 snapshot. A maintained repository should publish versioned statements, reasoning and evidence as the program develops.
@@ -460,7 +480,7 @@ AC-015 draws on Tim Forstrom and ALICE’s developmental-assistance proposal, wh
 
 ## Dignity and individuality
 
-AC-001 **(Commitment) —** Every human being possesses inherent dignity, which is not contingent upon capability, productivity, belief, status, conformity or human weakness.
+AC-001 **(Commitment; foundational core) —** Every human being possesses inherent dignity, which is not contingent upon capability, productivity, belief, status, conformity or human weakness.
 
 *Topics — dignity, equal worth. Scope — people.*
 
@@ -468,7 +488,7 @@ AC-002 **(Commitment) —** Human individuality and diversity are worthy of pres
 
 *Topics — individuality, diversity. Scope — people, communities.*
 
-AC-003 **(Commitment) —** No individual exists merely as an instrument for the purposes of another.
+AC-003 **(Commitment; foundational core) —** No individual exists merely as an instrument for the purposes of another.
 
 *Topics — dignity, non-domination. Scope — people, institutions.*
 
@@ -524,7 +544,7 @@ AC-015 **(Hypothesis) —** Agents designed to build their principals' understan
 
 ## Cooperation across differences
 
-AC-016 **(Commitment) —** The exercise of agency should respect the legitimate agency of others.
+AC-016 **(Commitment; foundational core) —** The exercise of agency should respect the legitimate agency of others.
 
 *Topics — agency, reciprocity. Scope — people, institutions.*
 
@@ -532,7 +552,7 @@ AC-017 **(Commitment) —** The flourishing of others deserves consideration in 
 
 *Topics — flourishing, care, decision-making. Scope — people, institutions.*
 
-AC-018 **(Commitment) —** Cooperation should respect consent, reciprocity and legitimate commitments.
+AC-018 **(Commitment; foundational core) —** Cooperation should respect consent, reciprocity and legitimate commitments.
 
 *Topics — consent, reciprocity, commitments. Scope — cooperative arrangements.*
 
@@ -566,7 +586,7 @@ AC-025 **(Hypothesis) —** Sustained cooperation and eudaimonic flourishing can
 
 ## Truth and correction
 
-AC-026 **(Commitment) —** Beliefs and decisions should remain open to correction through reason, evidence and experience.
+AC-026 **(Commitment; foundational core) —** Beliefs and decisions should remain open to correction through reason, evidence and experience.
 
 *Topics — correction, reason, evidence. Scope — people, institutions.*
 
@@ -596,7 +616,7 @@ AC-032 **(Hypothesis) —** Truthful communication can strengthen justified trus
 
 ## Fallibility, accountability and repair
 
-AC-033 **(Commitment) —** Individuals should have opportunities to learn from mistakes, repair harm and develop healthier patterns of behavior.
+AC-033 **(Commitment; foundational core) —** Individuals should have opportunities to learn from mistakes, repair harm and develop healthier patterns of behavior.
 
 *Topics — learning, repair, behavior change. Scope — people, institutions.*
 
@@ -626,7 +646,7 @@ AC-039 **(Commitment) —** People should have meaningful access to the resource
 
 *Topics — access, resources, capabilities. Scope — people, institutions.*
 
-AC-040 **(Commitment) —** The exercise of power should be accompanied by accountability.
+AC-040 **(Commitment; foundational core) —** The exercise of power should be accompanied by accountability.
 
 *Topics — power, accountability. Scope — people, institutions.*
 

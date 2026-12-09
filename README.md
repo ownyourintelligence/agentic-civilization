@@ -48,4 +48,5 @@ The essay is authored by Travis E. Oliphant with the assistance and contribution
 
 ## Licensing
 
-License terms have not yet been selected. Open licensing is planned for the shared registry; the author and maintainers will record the chosen terms before distribution under that license. This repository does not grant additional reuse rights through a software or content license at this stage.
+- **Project material.** The essay, figures, charter, proposition registry (including its data and generated views), and other documentation are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+- **Code.** All code in this repository, including the registry generation and validation scripts, is licensed under the [MIT License](https://opensource.org/license/mit).
