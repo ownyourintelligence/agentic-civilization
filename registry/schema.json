@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agentic Civilization proposition registry",
+  "type": "object",
+  "required": [
+    "title",
+    "registryVersion",
+    "publicationStatus",
+    "statementCount",
+    "themes",
+    "statements"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "registryVersion": {
+      "type": "string"
+    },
+    "publicationStatus": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "released"
+      ]
+    },
+    "statementCount": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "themes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/theme"
+      }
+    },
+    "statements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/statement"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "stringList": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "theme": {
+      "type": "object",
+      "required": [
+        "id",
+        "label",
+        "statementIds",
+        "guidingCommitment",
+        "explanation"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "statementIds": {
+          "$ref": "#/$defs/stringList"
+        },
+        "guidingCommitment": {
+          "type": "string"
+        },
+        "explanation": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "statement": {
+      "type": "object",
+      "required": [
+        "id",
+        "version",
+        "title",
+        "text",
+        "kind",
+        "roles",
+        "primaryTheme",
+        "themes",
+        "topics",
+        "scope",
+        "evidenceStatus"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^AC-[0-9]{3,}$"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "normative",
+            "descriptive",
+            "conceptual"
+          ]
+        },
+        "roles": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "commitment",
+              "working_premise",
+              "hypothesis",
+              "conceptual_framework",
+              "safeguard",
+              "service_obligation"
+            ]
+          }
+        },
+        "primaryTheme": {
+          "type": "string"
+        },
+        "themes": {
+          "$ref": "#/$defs/stringList"
+        },
+        "topics": {
+          "$ref": "#/$defs/stringList"
+        },
+        "scope": {
+          "$ref": "#/$defs/stringList"
+        },
+        "evidenceStatus": {
+          "type": "string",
+          "enum": [
+            "not_assessed",
+            "not_applicable"
+          ]
+        },
+        "attribution": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

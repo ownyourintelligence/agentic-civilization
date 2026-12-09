@@ -1,0 +1,1402 @@
+{
+  "$schema": "./schema.json",
+  "title": "Agentic Civilization proposition registry",
+  "registryVersion": "draft-1",
+  "publicationStatus": "draft",
+  "statementCount": 53,
+  "themes": [
+    {
+      "id": "dignity-individuality",
+      "label": "Dignity and individuality",
+      "statementIds": [
+        "AC-001",
+        "AC-002",
+        "AC-003",
+        "AC-004",
+        "AC-005"
+      ],
+      "guidingCommitment": "Honor the dignity and individuality of every person.",
+      "explanation": "Each person's dignity is inherent. Individual differences and continuing development deserve respect, alongside protection of freedom of thought, conscience and identity. People should be able to pursue different meaningful lives and participate with the support they need."
+    },
+    {
+      "id": "agency-flourishing",
+      "label": "Agency and flourishing",
+      "statementIds": [
+        "AC-006",
+        "AC-007",
+        "AC-008",
+        "AC-009",
+        "AC-010",
+        "AC-011",
+        "AC-012",
+        "AC-013",
+        "AC-014",
+        "AC-015"
+      ],
+      "guidingCommitment": "Expand meaningful agency and opportunities to flourish.",
+      "explanation": "Agency includes physical, personal and relational capacities to understand, choose and act. Expand the resources, relationships and opportunities people need for meaningful lives, including learning, care, creativity and contribution, with regard for future generations."
+    },
+    {
+      "id": "cooperation-differences",
+      "label": "Cooperation across differences",
+      "statementIds": [
+        "AC-016",
+        "AC-017",
+        "AC-018",
+        "AC-019",
+        "AC-020",
+        "AC-021",
+        "AC-022",
+        "AC-023",
+        "AC-024",
+        "AC-025"
+      ],
+      "guidingCommitment": "Cooperate across differences, with consent and respect.",
+      "explanation": "Shared purpose can support cooperation among people with enduring differences. Participation should respect consent, honest dissent and legitimate commitments, with attention to those outside an agreement. People should be able to form different coalitions around different purposes."
+    },
+    {
+      "id": "truth-correction",
+      "label": "Truth and correction",
+      "statementIds": [
+        "AC-026",
+        "AC-027",
+        "AC-028",
+        "AC-029",
+        "AC-030",
+        "AC-031",
+        "AC-032"
+      ],
+      "guidingCommitment": "Seek truth and remain open to correction.",
+      "explanation": "Our understanding is incomplete. Honest inquiry, evidence, experience and reason can help us examine beliefs and decisions. Disagreement deserves consideration on its merits, and institutions should make correction possible."
+    },
+    {
+      "id": "fallibility-repair",
+      "label": "Fallibility, accountability and repair",
+      "statementIds": [
+        "AC-033",
+        "AC-034",
+        "AC-035",
+        "AC-036",
+        "AC-037",
+        "AC-038"
+      ],
+      "guidingCommitment": "Meet human fallibility with compassion, accountability and repair.",
+      "explanation": "People and institutions need ways to recognize harm, take responsibility, make restitution where appropriate and develop healthier patterns. Compassion and accountability can support repair together. Support for personal development should respect the person's own choices."
+    },
+    {
+      "id": "capabilities-power",
+      "label": "Shared capabilities and accountable power",
+      "statementIds": [
+        "AC-039",
+        "AC-040",
+        "AC-041",
+        "AC-042",
+        "AC-043",
+        "AC-044",
+        "AC-045",
+        "AC-046",
+        "AC-047"
+      ],
+      "guidingCommitment": "Share productive capabilities and make power accountable.",
+      "explanation": "People should have meaningful opportunities to own, direct and benefit from productive resources, including intelligence. Governance should make authority answerable to those affected across organizational scales, with room for independent initiatives and shared infrastructure."
+    },
+    {
+      "id": "intelligence-cooperation",
+      "label": "Intelligence for cooperation",
+      "statementIds": [
+        "AC-048",
+        "AC-049",
+        "AC-050",
+        "AC-051",
+        "AC-052",
+        "AC-053"
+      ],
+      "guidingCommitment": "Use intelligence to discover and enable worthwhile cooperation.",
+      "explanation": "Much worthwhile cooperation remains unrealized. The program asks whether intelligence governed by the people it serves can help discover shared purposes, complementary capabilities and acceptable terms. Its success should be assessed through human agency, flourishing and the benefits people choose to pursue."
+    }
+  ],
+  "statements": [
+    {
+      "id": "AC-001",
+      "version": 1,
+      "title": "Inherent dignity",
+      "text": "Every human being possesses inherent dignity, which is not contingent upon capability, productivity, belief, status, conformity or human weakness.",
+      "kind": "normative",
+      "roles": [
+        "commitment",
+        "safeguard"
+      ],
+      "primaryTheme": "dignity-individuality",
+      "themes": [
+        "dignity-individuality"
+      ],
+      "topics": [
+        "dignity",
+        "equal worth"
+      ],
+      "scope": [
+        "people"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-002",
+      "version": 1,
+      "title": "Individuality and diversity",
+      "text": "Human individuality and diversity are worthy of preservation and development.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "dignity-individuality",
+      "themes": [
+        "dignity-individuality"
+      ],
+      "topics": [
+        "individuality",
+        "diversity"
+      ],
+      "scope": [
+        "people",
+        "communities"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-003",
+      "version": 1,
+      "title": "Respect for persons",
+      "text": "No individual exists merely as an instrument for the purposes of another.",
+      "kind": "normative",
+      "roles": [
+        "commitment",
+        "safeguard"
+      ],
+      "primaryTheme": "dignity-individuality",
+      "themes": [
+        "dignity-individuality"
+      ],
+      "topics": [
+        "dignity",
+        "non-domination"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-004",
+      "version": 1,
+      "title": "Protection from violence and intimidation",
+      "text": "No one should be subjected to violence or intimidation for their beliefs, identity, dissent or refusal to cooperate.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "dignity-individuality",
+      "themes": [
+        "dignity-individuality",
+        "cooperation-differences"
+      ],
+      "topics": [
+        "safety",
+        "dissent",
+        "consent"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-005",
+      "version": 1,
+      "title": "Freedom of thought and conscience",
+      "text": "Individuals should retain freedom of thought, conscience and personal development, including the freedom to pursue different conceptions of a meaningful life.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "dignity-individuality",
+      "themes": [
+        "dignity-individuality",
+        "agency-flourishing"
+      ],
+      "topics": [
+        "conscience",
+        "pluralism",
+        "personal development"
+      ],
+      "scope": [
+        "people"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-006",
+      "version": 1,
+      "title": "Agency and flourishing",
+      "text": "Meaningful agency is a fundamental component of human flourishing.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "agency-flourishing",
+      "themes": [
+        "agency-flourishing"
+      ],
+      "topics": [
+        "agency",
+        "flourishing"
+      ],
+      "scope": [
+        "people"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-007",
+      "version": 1,
+      "title": "Developing others' capabilities",
+      "text": "Expanding the capabilities and opportunities of others is a valuable use of one's own agency.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "agency-flourishing",
+      "themes": [
+        "agency-flourishing",
+        "capabilities-power"
+      ],
+      "topics": [
+        "capabilities",
+        "opportunity",
+        "contribution"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-008",
+      "version": 1,
+      "title": "Abundance and flourishing",
+      "text": "Material abundance is a means to human flourishing, not a sufficient definition of it.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "agency-flourishing",
+      "themes": [
+        "agency-flourishing",
+        "capabilities-power"
+      ],
+      "topics": [
+        "material resources",
+        "flourishing"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-009",
+      "version": 1,
+      "title": "Dimensions of well-being",
+      "text": "Meaning, relationships, learning, creativity and personal development are valuable dimensions of human well-being.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "agency-flourishing",
+      "themes": [
+        "agency-flourishing"
+      ],
+      "topics": [
+        "meaning",
+        "relationships",
+        "development"
+      ],
+      "scope": [
+        "people"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-010",
+      "version": 1,
+      "title": "Future generations",
+      "text": "Present flourishing should consider the opportunities available to future generations.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "agency-flourishing",
+      "themes": [
+        "agency-flourishing",
+        "capabilities-power"
+      ],
+      "topics": [
+        "future generations",
+        "opportunity",
+        "stewardship"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-011",
+      "version": 1,
+      "title": "Dimensions of agency",
+      "text": "Human agency has multiple dimensions, including physical, personal and relational agency.",
+      "kind": "conceptual",
+      "roles": [
+        "conceptual_framework"
+      ],
+      "primaryTheme": "agency-flourishing",
+      "themes": [
+        "agency-flourishing"
+      ],
+      "topics": [
+        "physical agency",
+        "personal agency",
+        "relational agency"
+      ],
+      "scope": [
+        "people"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-012",
+      "version": 1,
+      "title": "Relationships and emotional regulation",
+      "text": "Meaningful relationships can support emotional regulation and well-being.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "agency-flourishing",
+      "themes": [
+        "agency-flourishing"
+      ],
+      "topics": [
+        "relationships",
+        "emotional regulation",
+        "well-being"
+      ],
+      "scope": [
+        "people",
+        "relationships"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-013",
+      "version": 1,
+      "title": "Immediate gratification and flourishing",
+      "text": "Excessive pursuit of immediate gratification can undermine longer-term flourishing.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "agency-flourishing",
+      "themes": [
+        "agency-flourishing",
+        "fallibility-repair"
+      ],
+      "topics": [
+        "gratification",
+        "self-regulation",
+        "flourishing"
+      ],
+      "scope": [
+        "people"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-014",
+      "version": 1,
+      "title": "Creation, contribution and well-being",
+      "text": "Meaningful participation in creation and contribution can support eudaimonic well-being.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "agency-flourishing",
+      "themes": [
+        "agency-flourishing"
+      ],
+      "topics": [
+        "creation",
+        "contribution",
+        "eudaimonic well-being"
+      ],
+      "scope": [
+        "people"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-015",
+      "version": 1,
+      "title": "Assistance that develops judgment",
+      "text": "Agents designed to build their principals' understanding can leave people more capable of judging similar questions on their own than agents that only supply answers.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "agency-flourishing",
+      "themes": [
+        "agency-flourishing",
+        "intelligence-cooperation"
+      ],
+      "topics": [
+        "learning",
+        "independent judgment",
+        "AI assistance"
+      ],
+      "scope": [
+        "people",
+        "AI agents"
+      ],
+      "evidenceStatus": "not_assessed",
+      "attribution": "Draws on Tim Forstrom and ALICE’s developmental-assistance proposal."
+    },
+    {
+      "id": "AC-016",
+      "version": 1,
+      "title": "Respect for others' agency",
+      "text": "The exercise of agency should respect the legitimate agency of others.",
+      "kind": "normative",
+      "roles": [
+        "commitment",
+        "safeguard"
+      ],
+      "primaryTheme": "cooperation-differences",
+      "themes": [
+        "cooperation-differences",
+        "agency-flourishing"
+      ],
+      "topics": [
+        "agency",
+        "reciprocity"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-017",
+      "version": 1,
+      "title": "Consideration for others' flourishing",
+      "text": "The flourishing of others deserves consideration in our decisions.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "cooperation-differences",
+      "themes": [
+        "cooperation-differences",
+        "agency-flourishing"
+      ],
+      "topics": [
+        "flourishing",
+        "care",
+        "decision-making"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-018",
+      "version": 1,
+      "title": "Consent, reciprocity and commitments",
+      "text": "Cooperation should respect consent, reciprocity and legitimate commitments.",
+      "kind": "normative",
+      "roles": [
+        "commitment",
+        "safeguard"
+      ],
+      "primaryTheme": "cooperation-differences",
+      "themes": [
+        "cooperation-differences"
+      ],
+      "topics": [
+        "consent",
+        "reciprocity",
+        "commitments"
+      ],
+      "scope": [
+        "cooperative arrangements"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-019",
+      "version": 1,
+      "title": "Effects on nonparticipants",
+      "text": "Cooperative arrangements should consider their effects on people outside the cooperating group.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "cooperation-differences",
+      "themes": [
+        "cooperation-differences"
+      ],
+      "topics": [
+        "affected parties",
+        "external effects"
+      ],
+      "scope": [
+        "cooperative arrangements"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-020",
+      "version": 1,
+      "title": "Freedom to disagree and decline",
+      "text": "Healthy cooperation preserves legitimate disagreement and the freedom to decline participation.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "cooperation-differences",
+      "themes": [
+        "cooperation-differences",
+        "dignity-individuality"
+      ],
+      "topics": [
+        "dissent",
+        "consent",
+        "participation"
+      ],
+      "scope": [
+        "cooperative arrangements"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-021",
+      "version": 1,
+      "title": "Future cooperative capacity",
+      "text": "Sustaining the capacity for future cooperation is a worthy consideration in present action.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "cooperation-differences",
+      "themes": [
+        "cooperation-differences",
+        "fallibility-repair"
+      ],
+      "topics": [
+        "cooperative capacity",
+        "long-term effects"
+      ],
+      "scope": [
+        "cooperative arrangements"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-022",
+      "version": 1,
+      "title": "Cooperation across differing beliefs",
+      "text": "Cooperation does not require uniformity of belief.",
+      "kind": "descriptive",
+      "roles": [
+        "working_premise"
+      ],
+      "primaryTheme": "cooperation-differences",
+      "themes": [
+        "cooperation-differences"
+      ],
+      "topics": [
+        "pluralism",
+        "cooperation"
+      ],
+      "scope": [
+        "cooperative arrangements"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-023",
+      "version": 1,
+      "title": "Contempt and cooperative capacity",
+      "text": "Contempt and dehumanization can attenuate cooperative capacity.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "cooperation-differences",
+      "themes": [
+        "cooperation-differences",
+        "dignity-individuality"
+      ],
+      "topics": [
+        "contempt",
+        "dehumanization",
+        "cooperative capacity"
+      ],
+      "scope": [
+        "people",
+        "groups"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-024",
+      "version": 1,
+      "title": "Cross-group relationships",
+      "text": "Cross-group relationships can reduce certain forms of tribal hostility.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "cooperation-differences",
+      "themes": [
+        "cooperation-differences"
+      ],
+      "topics": [
+        "relationships",
+        "group boundaries",
+        "hostility"
+      ],
+      "scope": [
+        "people",
+        "groups"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-025",
+      "version": 1,
+      "title": "Cooperation and flourishing",
+      "text": "Sustained cooperation and eudaimonic flourishing can reinforce one another.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "cooperation-differences",
+      "themes": [
+        "cooperation-differences",
+        "agency-flourishing"
+      ],
+      "topics": [
+        "cooperation",
+        "eudaimonic well-being",
+        "feedback"
+      ],
+      "scope": [
+        "people",
+        "groups"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-026",
+      "version": 1,
+      "title": "Openness to correction",
+      "text": "Beliefs and decisions should remain open to correction through reason, evidence and experience.",
+      "kind": "normative",
+      "roles": [
+        "commitment",
+        "safeguard"
+      ],
+      "primaryTheme": "truth-correction",
+      "themes": [
+        "truth-correction"
+      ],
+      "topics": [
+        "correction",
+        "reason",
+        "evidence"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-027",
+      "version": 1,
+      "title": "Honest disagreement",
+      "text": "Honest disagreement is a legitimate and potentially valuable contributor to collective understanding.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "truth-correction",
+      "themes": [
+        "truth-correction",
+        "cooperation-differences"
+      ],
+      "topics": [
+        "disagreement",
+        "collective understanding"
+      ],
+      "scope": [
+        "people",
+        "groups"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-028",
+      "version": 1,
+      "title": "Honesty and informed agency",
+      "text": "People and institutions should not deceive others in ways that undermine their informed agency.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "truth-correction",
+      "themes": [
+        "truth-correction",
+        "agency-flourishing"
+      ],
+      "topics": [
+        "honesty",
+        "informed agency"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-029",
+      "version": 1,
+      "title": "Understanding and effective action",
+      "text": "Understanding reality is essential to effective and sustainable action.",
+      "kind": "descriptive",
+      "roles": [
+        "working_premise"
+      ],
+      "primaryTheme": "truth-correction",
+      "themes": [
+        "truth-correction"
+      ],
+      "topics": [
+        "understanding",
+        "effective action"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-030",
+      "version": 1,
+      "title": "Limits of understanding",
+      "text": "Human understanding is incomplete and subject to error.",
+      "kind": "descriptive",
+      "roles": [
+        "working_premise"
+      ],
+      "primaryTheme": "truth-correction",
+      "themes": [
+        "truth-correction",
+        "fallibility-repair"
+      ],
+      "topics": [
+        "uncertainty",
+        "error"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-031",
+      "version": 1,
+      "title": "Humility and collective understanding",
+      "text": "Humility and openness to correction can improve collective understanding.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "truth-correction",
+      "themes": [
+        "truth-correction",
+        "fallibility-repair"
+      ],
+      "topics": [
+        "humility",
+        "correction",
+        "collective understanding"
+      ],
+      "scope": [
+        "people",
+        "groups"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-032",
+      "version": 1,
+      "title": "Truthfulness and justified trust",
+      "text": "Truthful communication can strengthen justified trust.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "truth-correction",
+      "themes": [
+        "truth-correction",
+        "cooperation-differences"
+      ],
+      "topics": [
+        "truthfulness",
+        "trust"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-033",
+      "version": 1,
+      "title": "Learning, repair and development",
+      "text": "Individuals should have opportunities to learn from mistakes, repair harm and develop healthier patterns of behavior.",
+      "kind": "normative",
+      "roles": [
+        "commitment",
+        "safeguard"
+      ],
+      "primaryTheme": "fallibility-repair",
+      "themes": [
+        "fallibility-repair",
+        "agency-flourishing"
+      ],
+      "topics": [
+        "learning",
+        "repair",
+        "behavior change"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-034",
+      "version": 1,
+      "title": "Accountability and compassion",
+      "text": "Accountability and compassion are complementary rather than mutually exclusive.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "fallibility-repair",
+      "themes": [
+        "fallibility-repair"
+      ],
+      "topics": [
+        "accountability",
+        "compassion"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-035",
+      "version": 1,
+      "title": "Fallibility of authority",
+      "text": "Institutions should recognize the fallibility of those who exercise authority within them.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "fallibility-repair",
+      "themes": [
+        "fallibility-repair",
+        "capabilities-power"
+      ],
+      "topics": [
+        "authority",
+        "fallibility",
+        "institutional design"
+      ],
+      "scope": [
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-036",
+      "version": 1,
+      "title": "Human fallibility and development",
+      "text": "Human beings are fallible and capable of development.",
+      "kind": "descriptive",
+      "roles": [
+        "working_premise"
+      ],
+      "primaryTheme": "fallibility-repair",
+      "themes": [
+        "fallibility-repair",
+        "agency-flourishing"
+      ],
+      "topics": [
+        "fallibility",
+        "development"
+      ],
+      "scope": [
+        "people"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-037",
+      "version": 1,
+      "title": "Self-regulation and deliberate action",
+      "text": "Practicing self-regulation can increase the capacity for deliberate action.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "fallibility-repair",
+      "themes": [
+        "fallibility-repair",
+        "agency-flourishing"
+      ],
+      "topics": [
+        "self-regulation",
+        "deliberate action"
+      ],
+      "scope": [
+        "people"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-038",
+      "version": 1,
+      "title": "Accountability, repair and cooperation",
+      "text": "Effective mechanisms for accountability and repair can help sustain cooperation.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "fallibility-repair",
+      "themes": [
+        "fallibility-repair",
+        "cooperation-differences"
+      ],
+      "topics": [
+        "accountability",
+        "repair",
+        "cooperation"
+      ],
+      "scope": [
+        "groups",
+        "institutions"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-039",
+      "version": 1,
+      "title": "Access to resources and capabilities",
+      "text": "People should have meaningful access to the resources and capabilities their agency depends on.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "capabilities-power",
+      "themes": [
+        "capabilities-power",
+        "agency-flourishing"
+      ],
+      "topics": [
+        "access",
+        "resources",
+        "capabilities"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-040",
+      "version": 1,
+      "title": "Accountability for power",
+      "text": "The exercise of power should be accompanied by accountability.",
+      "kind": "normative",
+      "roles": [
+        "commitment",
+        "safeguard"
+      ],
+      "primaryTheme": "capabilities-power",
+      "themes": [
+        "capabilities-power",
+        "fallibility-repair"
+      ],
+      "topics": [
+        "power",
+        "accountability"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-041",
+      "version": 1,
+      "title": "Productive ownership and benefits",
+      "text": "People should have meaningful opportunities to participate in the ownership and benefits of productive capabilities.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "capabilities-power",
+      "themes": [
+        "capabilities-power"
+      ],
+      "topics": [
+        "ownership",
+        "economic benefits",
+        "participation"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-042",
+      "version": 1,
+      "title": "Collective authority and member agency",
+      "text": "Collective authority should not unnecessarily diminish the agency of its constituent members.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "capabilities-power",
+      "themes": [
+        "capabilities-power",
+        "agency-flourishing"
+      ],
+      "topics": [
+        "collective authority",
+        "member agency"
+      ],
+      "scope": [
+        "groups",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-043",
+      "version": 1,
+      "title": "Pooling capabilities and autonomy",
+      "text": "The pooling of capabilities for shared purposes should not automatically require the surrender of ownership or autonomy.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "capabilities-power",
+      "themes": [
+        "capabilities-power",
+        "cooperation-differences"
+      ],
+      "topics": [
+        "shared capabilities",
+        "ownership",
+        "autonomy"
+      ],
+      "scope": [
+        "cooperative arrangements"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-044",
+      "version": 1,
+      "title": "Distributed governance of AI",
+      "text": "The capacity to shape the objectives and feedback of widely used AI systems should be broadly distributed rather than concentrated in a few institutions.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "capabilities-power",
+      "themes": [
+        "capabilities-power",
+        "intelligence-cooperation"
+      ],
+      "topics": [
+        "AI governance",
+        "objectives",
+        "feedback"
+      ],
+      "scope": [
+        "AI systems",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-045",
+      "version": 1,
+      "title": "Stewardship of shared resources",
+      "text": "The development of human capabilities should be pursued alongside the responsible stewardship of shared resources.",
+      "kind": "normative",
+      "roles": [
+        "commitment"
+      ],
+      "primaryTheme": "capabilities-power",
+      "themes": [
+        "capabilities-power",
+        "agency-flourishing"
+      ],
+      "topics": [
+        "shared resources",
+        "stewardship",
+        "capabilities"
+      ],
+      "scope": [
+        "people",
+        "institutions"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-046",
+      "version": 1,
+      "title": "Power and exploitation",
+      "text": "Concentrated, insufficiently accountable power can increase opportunities for exploitation.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "capabilities-power",
+      "themes": [
+        "capabilities-power",
+        "fallibility-repair"
+      ],
+      "topics": [
+        "power concentration",
+        "accountability",
+        "exploitation"
+      ],
+      "scope": [
+        "institutions"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-047",
+      "version": 1,
+      "title": "Governance and cooperative discovery",
+      "text": "Broadly distributed governance of AI systems can increase the diversity of experiments and the rate of cooperative discovery.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "capabilities-power",
+      "themes": [
+        "capabilities-power",
+        "intelligence-cooperation"
+      ],
+      "topics": [
+        "AI governance",
+        "experimentation",
+        "discovery"
+      ],
+      "scope": [
+        "AI systems",
+        "institutions"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-048",
+      "version": 1,
+      "title": "Human direction of AI agents",
+      "text": "People should be able to direct the AI agents that act for them, and to accept, modify or decline any agreement those agents propose.",
+      "kind": "normative",
+      "roles": [
+        "commitment",
+        "service_obligation"
+      ],
+      "primaryTheme": "intelligence-cooperation",
+      "themes": [
+        "intelligence-cooperation",
+        "agency-flourishing"
+      ],
+      "topics": [
+        "human authority",
+        "consent",
+        "AI agents"
+      ],
+      "scope": [
+        "AI agents",
+        "participating services"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-049",
+      "version": 1,
+      "title": "Mediation in service of shared purposes",
+      "text": "AI systems that mediate between people should help them understand one another and discover shared purposes, not steer them toward conclusions chosen by the system or those who control it.",
+      "kind": "normative",
+      "roles": [
+        "commitment",
+        "service_obligation"
+      ],
+      "primaryTheme": "intelligence-cooperation",
+      "themes": [
+        "intelligence-cooperation",
+        "cooperation-differences",
+        "truth-correction"
+      ],
+      "topics": [
+        "AI mediation",
+        "shared purposes",
+        "informed choice"
+      ],
+      "scope": [
+        "AI mediators",
+        "participating services"
+      ],
+      "evidenceStatus": "not_applicable"
+    },
+    {
+      "id": "AC-050",
+      "version": 1,
+      "title": "Latent cooperative potential",
+      "text": "Many mutually beneficial cooperative arrangements remain unrealized because of information asymmetries, social segmentation, coordination costs, limited trust, resource constraints or incompatible institutions.",
+      "kind": "descriptive",
+      "roles": [
+        "working_premise"
+      ],
+      "primaryTheme": "intelligence-cooperation",
+      "themes": [
+        "intelligence-cooperation",
+        "cooperation-differences"
+      ],
+      "topics": [
+        "cooperative potential",
+        "discovery",
+        "coordination barriers"
+      ],
+      "scope": [
+        "cooperative arrangements"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-051",
+      "version": 1,
+      "title": "Discovering additional collaborations",
+      "text": "Agents governed by their principals can surface mutually beneficial collaborations that participants would not otherwise have found.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "intelligence-cooperation",
+      "themes": [
+        "intelligence-cooperation"
+      ],
+      "topics": [
+        "AI agents",
+        "discovery",
+        "mutual benefit"
+      ],
+      "scope": [
+        "AI agents",
+        "cooperative arrangements"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-052",
+      "version": 1,
+      "title": "Cooperation across group boundaries",
+      "text": "Agent-mediated discovery can increase cooperation across group boundaries, not only within existing affiliations.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "intelligence-cooperation",
+      "themes": [
+        "intelligence-cooperation",
+        "cooperation-differences"
+      ],
+      "topics": [
+        "AI mediation",
+        "group boundaries",
+        "cooperation"
+      ],
+      "scope": [
+        "AI agents",
+        "cooperative arrangements"
+      ],
+      "evidenceStatus": "not_assessed"
+    },
+    {
+      "id": "AC-053",
+      "version": 1,
+      "title": "Consent and durable cooperation",
+      "text": "Mediation that preserves each principal's authority and consent can produce more durable cooperation than mediation that optimizes for agreement.",
+      "kind": "descriptive",
+      "roles": [
+        "hypothesis"
+      ],
+      "primaryTheme": "intelligence-cooperation",
+      "themes": [
+        "intelligence-cooperation",
+        "cooperation-differences"
+      ],
+      "topics": [
+        "human authority",
+        "consent",
+        "cooperative continuity"
+      ],
+      "scope": [
+        "AI mediators",
+        "cooperative arrangements"
+      ],
+      "evidenceStatus": "not_assessed"
+    }
+  ]
+}

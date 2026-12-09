@@ -1,0 +1,110 @@
+{
+  "sourceDocumentUrl": "https://docs.google.com/document/d/1BCE371LURBy-2Spa7hVspbTcO-DUn4E433MK4DOMyX4",
+  "sourceDocumentId": "1BCE371LURBy-2Spa7hVspbTcO-DUn4E433MK4DOMyX4",
+  "sourceDocumentTitle": "Toward an Agentic Civilization — Achieving Sustained Global Cooperation and Human Flourishing",
+  "sourceRevisionId": "AIABs5_l2M6DadruRuwhsTMcropyEW3tU9K_S2CKg8iM0vF_cp0PdwewQPYJhAJX0jBPdN5p6LPIu42d8Ehefn6LWJD78Bp2pqM325Yq7Zc",
+  "sourceModifiedAt": "2026-12-08T10:00:05.499Z",
+  "retrievedAt": "2026-12-09T00:25:27Z",
+  "textExportFormat": "text/markdown",
+  "figureExportFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "markdownPath": "essay.md",
+  "markdownSha256": "05c82ecfd4c486bb3d4c9e6dc424844fe1092287d7c9d98e45c298cecd72122a",
+  "figureCount": 8,
+  "figures": [
+    {
+      "figure": 1,
+      "path": "assets/figures/figure-01-hope.png",
+      "alt": "Hope as a generative feedback loop",
+      "sourceInlineObjectId": "kix.sheohyb7cc6o",
+      "sourceMediaPath": "word/media/image8.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1359575,
+      "sha256": "96a288ba7fdacbe6b154e5d920328c790619e377e6b212210c9fdaa4c8146553"
+    },
+    {
+      "figure": 2,
+      "path": "assets/figures/figure-02-segmentation-and-cooperative-discovery.png",
+      "alt": "Two contrasting uses of computational mediation",
+      "sourceInlineObjectId": "kix.p4ery5j6jy0g",
+      "sourceMediaPath": "word/media/image6.png",
+      "width": 1568,
+      "height": 1003,
+      "bytes": 1387538,
+      "sha256": "0bb7ce4e93a202cb31a74ff59646df96c9082fa83d7171a4f8659634f5358d81"
+    },
+    {
+      "figure": 3,
+      "path": "assets/figures/figure-03-agency-harmony.png",
+      "alt": "The Agency Harmony Framework",
+      "sourceInlineObjectId": "kix.z31oshz0evlg",
+      "sourceMediaPath": "word/media/image3.png",
+      "width": 1020,
+      "height": 960,
+      "bytes": 119476,
+      "sha256": "6a310aad4c8bc127cf4f45b35a8ef98d78e1dc9bc4c0de87ad506d836cf9c255"
+    },
+    {
+      "figure": 4,
+      "path": "assets/figures/figure-04-eudaimonic-flourishing.png",
+      "alt": "A proposed recursive model of eudaimonic flourishing",
+      "sourceInlineObjectId": "kix.1wv5d9kiw67a",
+      "sourceMediaPath": "word/media/image5.png",
+      "width": 1100,
+      "height": 1250,
+      "bytes": 73214,
+      "sha256": "03d452869438606f2d76e06f982ff96787aa088b219136d6dcbfc72544b3af6f"
+    },
+    {
+      "figure": 5,
+      "path": "assets/figures/figure-05-independent-agreement.png",
+      "alt": "Five hypothetical participants consider the seven themes independently",
+      "sourceInlineObjectId": "kix.2f2be7c065ox",
+      "sourceMediaPath": "word/media/image7.png",
+      "width": 2048,
+      "height": 1350,
+      "bytes": 473075,
+      "sha256": "7a954aa8be750f84fef7c61ff32cf6f0eaba5d3b4997b84fc2ceaec9584c251a"
+    },
+    {
+      "figure": 6,
+      "path": "assets/figures/figure-06-latent-cooperative-potential.png",
+      "alt": "Latent cooperative potential",
+      "sourceInlineObjectId": "kix.8zkv5zgjhnx4",
+      "sourceMediaPath": "word/media/image1.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1494226,
+      "sha256": "2c97b81533d5805fc34ae4437ff483b5af18d22aae80416860b70bd461291129"
+    },
+    {
+      "figure": 7,
+      "path": "assets/figures/figure-07-ai-mediated-human-alignment.png",
+      "alt": "Alignment among people, mediated by their agents",
+      "sourceInlineObjectId": "kix.3mu2bnf71x2u",
+      "sourceMediaPath": "word/media/image2.png",
+      "width": 1900,
+      "height": 900,
+      "bytes": 226874,
+      "sha256": "7baac8967ab21e034bf3c13aca4db2d630cad7deca45576b0ac80b87ff3cac10"
+    },
+    {
+      "figure": 8,
+      "path": "assets/figures/figure-08-multiscale-connectedness.png",
+      "alt": "Illustrative multiscale cooperation and selected strands of connectedness",
+      "sourceInlineObjectId": "kix.7c6wi88zan23",
+      "sourceMediaPath": "word/media/image4.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1711549,
+      "sha256": "e004662177922ad3bfbd0e5a4132ce9efdc851c3aa9b8d3ae273c0ef063cd47d"
+    }
+  ],
+  "conversionNotes": [
+    "The essay uses the current Google Drive native Markdown export.",
+    "Image reference definitions containing embedded base64 data were replaced by relative links to the original PNG files from the same current document’s DOCX export.",
+    "Image alternative text was drawn from the corresponding captions. Figure captions remain in their original positions.",
+    "Heading levels, numbered principles, the twelve-commitment table, inline emphasis, hyperlinks and the author footnote are preserved from the native Markdown export.",
+    "No prose, proposition or metadata wording was changed during export."
+  ]
+}

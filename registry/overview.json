@@ -1,0 +1,199 @@
+{
+  "title": "Three principles, seven themes and twelve commitments",
+  "registryVersion": "draft-1",
+  "publicationStatus": "draft",
+  "interpretation": "These are editorial presentations of the program, open to qualification and revision. Thematic connections indicate relevance. Each participant records their own position on a specific statement version and context, with assent given expressly.",
+  "principles": [
+    "Honor every person's dignity.",
+    "Expand meaningful human agency.",
+    "Discover and sustain cooperation across differences."
+  ],
+  "themes": [
+    {
+      "id": "dignity-individuality",
+      "label": "Dignity and individuality",
+      "statementIds": [
+        "AC-001",
+        "AC-002",
+        "AC-003",
+        "AC-004",
+        "AC-005"
+      ],
+      "guidingCommitment": "Honor the dignity and individuality of every person.",
+      "explanation": "Each person's dignity is inherent. Individual differences and continuing development deserve respect, alongside protection of freedom of thought, conscience and identity. People should be able to pursue different meaningful lives and participate with the support they need."
+    },
+    {
+      "id": "agency-flourishing",
+      "label": "Agency and flourishing",
+      "statementIds": [
+        "AC-006",
+        "AC-007",
+        "AC-008",
+        "AC-009",
+        "AC-010",
+        "AC-011",
+        "AC-012",
+        "AC-013",
+        "AC-014",
+        "AC-015"
+      ],
+      "guidingCommitment": "Expand meaningful agency and opportunities to flourish.",
+      "explanation": "Agency includes physical, personal and relational capacities to understand, choose and act. Expand the resources, relationships and opportunities people need for meaningful lives, including learning, care, creativity and contribution, with regard for future generations."
+    },
+    {
+      "id": "cooperation-differences",
+      "label": "Cooperation across differences",
+      "statementIds": [
+        "AC-016",
+        "AC-017",
+        "AC-018",
+        "AC-019",
+        "AC-020",
+        "AC-021",
+        "AC-022",
+        "AC-023",
+        "AC-024",
+        "AC-025"
+      ],
+      "guidingCommitment": "Cooperate across differences, with consent and respect.",
+      "explanation": "Shared purpose can support cooperation among people with enduring differences. Participation should respect consent, honest dissent and legitimate commitments, with attention to those outside an agreement. People should be able to form different coalitions around different purposes."
+    },
+    {
+      "id": "truth-correction",
+      "label": "Truth and correction",
+      "statementIds": [
+        "AC-026",
+        "AC-027",
+        "AC-028",
+        "AC-029",
+        "AC-030",
+        "AC-031",
+        "AC-032"
+      ],
+      "guidingCommitment": "Seek truth and remain open to correction.",
+      "explanation": "Our understanding is incomplete. Honest inquiry, evidence, experience and reason can help us examine beliefs and decisions. Disagreement deserves consideration on its merits, and institutions should make correction possible."
+    },
+    {
+      "id": "fallibility-repair",
+      "label": "Fallibility, accountability and repair",
+      "statementIds": [
+        "AC-033",
+        "AC-034",
+        "AC-035",
+        "AC-036",
+        "AC-037",
+        "AC-038"
+      ],
+      "guidingCommitment": "Meet human fallibility with compassion, accountability and repair.",
+      "explanation": "People and institutions need ways to recognize harm, take responsibility, make restitution where appropriate and develop healthier patterns. Compassion and accountability can support repair together. Support for personal development should respect the person's own choices."
+    },
+    {
+      "id": "capabilities-power",
+      "label": "Shared capabilities and accountable power",
+      "statementIds": [
+        "AC-039",
+        "AC-040",
+        "AC-041",
+        "AC-042",
+        "AC-043",
+        "AC-044",
+        "AC-045",
+        "AC-046",
+        "AC-047"
+      ],
+      "guidingCommitment": "Share productive capabilities and make power accountable.",
+      "explanation": "People should have meaningful opportunities to own, direct and benefit from productive resources, including intelligence. Governance should make authority answerable to those affected across organizational scales, with room for independent initiatives and shared infrastructure."
+    },
+    {
+      "id": "intelligence-cooperation",
+      "label": "Intelligence for cooperation",
+      "statementIds": [
+        "AC-048",
+        "AC-049",
+        "AC-050",
+        "AC-051",
+        "AC-052",
+        "AC-053"
+      ],
+      "guidingCommitment": "Use intelligence to discover and enable worthwhile cooperation.",
+      "explanation": "Much worthwhile cooperation remains unrealized. The program asks whether intelligence governed by the people it serves can help discover shared purposes, complementary capabilities and acceptable terms. Its success should be assessed through human agency, flourishing and the benefits people choose to pursue."
+    }
+  ],
+  "charterGroups": [
+    {
+      "heading": "People and flourishing",
+      "commitments": [
+        {
+          "number": 1,
+          "label": "Inherent dignity",
+          "statement": "Respect the inherent dignity of every person, independent of ability, belief, status or contribution."
+        },
+        {
+          "number": 2,
+          "label": "Individuality and conscience",
+          "statement": "Protect individuality, freedom of thought and conscience, and the freedom to pursue different conceptions of a meaningful life."
+        },
+        {
+          "number": 3,
+          "label": "Meaningful agency",
+          "statement": "Expand people's capabilities and opportunities to understand, choose, create and act, with respect for the agency of others."
+        },
+        {
+          "number": 4,
+          "label": "Flourishing across generations",
+          "statement": "Pursue flourishing through meaning, relationships, learning and material sufficiency while stewarding shared resources and future generations' opportunities."
+        }
+      ]
+    },
+    {
+      "heading": "Relationships and learning",
+      "commitments": [
+        {
+          "number": 5,
+          "label": "Truth and correction",
+          "statement": "Communicate honestly, examine evidence and keep beliefs and decisions open to correction."
+        },
+        {
+          "number": 6,
+          "label": "Development and repair",
+          "statement": "Give people opportunities to develop, learn from mistakes and repair harm, with compassion and accountability."
+        },
+        {
+          "number": 7,
+          "label": "Cooperation across differences",
+          "statement": "Seek shared purposes across enduring differences while protecting legitimate disagreement and the freedom to decline participation."
+        },
+        {
+          "number": 8,
+          "label": "Consent, commitments and affected people",
+          "statement": "Respect consent, reciprocity and legitimate commitments, and consider the benefits and burdens of cooperation for everyone affected."
+        }
+      ]
+    },
+    {
+      "heading": "Capabilities and governance",
+      "commitments": [
+        {
+          "number": 9,
+          "label": "Access and ownership",
+          "statement": "Broaden meaningful access to productive capabilities and opportunities to participate in their ownership, control and benefits."
+        },
+        {
+          "number": 10,
+          "label": "Accountable power",
+          "statement": "Make authority accountable at every scale, with defined limits, protected dissent and ways for affected people to challenge its exercise."
+        },
+        {
+          "number": 11,
+          "label": "Control of our agents",
+          "statement": "Keep people in control of the AI agents acting for them, including what those agents disclose and whether to accept, revise or decline proposals."
+        },
+        {
+          "number": 12,
+          "label": "Intelligence for cooperation",
+          "statement": "Use intelligence to help people understand one another, discover worthwhile cooperation and develop their capabilities while preserving their freedom of judgment."
+        }
+      ]
+    }
+  ]
+}
