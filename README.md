@@ -44,7 +44,7 @@ These commands use the Python standard library. They update registry views; they
 
 Use issues to discuss questions, objections, evidence and alternative formulations. Use pull requests for concrete proposed changes. See [CONTRIBUTING.md](CONTRIBUTING.md). Proposals can engage one part of the program without endorsing the whole framework.
 
-The essay is authored by Travis E. Oliphant with the assistance and contributions acknowledged in its text. Feedback and interest in the program may also be sent to [teoliphant@gmail.com](mailto:teoliphant@gmail.com).
+The essay is authored by Travis E. Oliphant with the assistance and contributions acknowledged in its text. Feedback and interest in the program may be expressed by raising issues in this repository or also sent to [teoliphant@gmail.com](mailto:teoliphant@gmail.com).
 
 ## Licensing
 
