@@ -18,7 +18,7 @@ CSV_FIELDS = [
 ]
 ALLOWED_ROLES = {
     "commitment", "working_premise", "hypothesis", "conceptual_framework",
-    "safeguard", "service_obligation",
+    "core", "safeguard", "service_obligation",
 }
 
 
@@ -96,19 +96,20 @@ def validate_sources(registry, overview):
         roles = set(statement["roles"])
         require(roles <= ALLOWED_ROLES, f"{identifier} has an unrecognized role.")
         primary_roles = roles & {
-            "commitment", "working_premise", "hypothesis", "conceptual_framework"
+            "commitment", "safeguard", "working_premise", "hypothesis", "conceptual_framework"
         }
         require(bool(primary_roles),
                 f"{identifier} must identify a statement role.")
         expected_roles = {
-            "normative": {"commitment"},
+            "normative": {"commitment", "safeguard"},
             "descriptive": {"working_premise", "hypothesis"},
             "conceptual": {"conceptual_framework"},
         }
         require(primary_roles <= expected_roles[statement["kind"]],
                 f"{identifier} has a role inconsistent with its kind.")
-        require(not (roles & {"safeguard", "service_obligation"})
-                or statement["kind"] == "normative",
+        require("core" not in roles or "commitment" in roles,
+                f"{identifier} marks a non-commitment as foundational.")
+        require("service_obligation" not in roles or statement["kind"] == "normative",
                 f"{identifier} assigns a normative duty to another kind.")
         require(statement["primaryTheme"] in theme_ids,
                 f"{identifier} has an unknown primary theme.")
@@ -171,17 +172,16 @@ def render_csv(registry):
 
 def render_appendix(registry):
     statements = {statement["id"]: statement for statement in registry["statements"]}
-    # In this registry, the safeguard role identifies the proposed foundational
-    # core. Keep membership in statements.json rather than a second list of IDs.
     foundational = [
         statement for statement in registry["statements"]
-        if "safeguard" in statement["roles"]
+        if "core" in statement["roles"]
     ]
     paragraphs = [
         "# Appendix C. Proposition registry",
         f"Collection `{registry['registryVersion']}` contains {len(statements)} statements.",
         "Each identifier stays attached to its statement as themes and reading orders change. "
-        "Commitments express values. Working premises and hypotheses are descriptive claims "
+        "Commitments express values. Safeguards specify duties of services acting for people. "
+        "Working premises and hypotheses are descriptive claims "
         "open to examination. The conceptual framework organizes the dimensions of agency.",
         "Participants can adopt, qualify, explore, disagree with or leave unanswered any statement. "
         "Each recorded response refers to its exact statement version and the participant's context. "
@@ -202,14 +202,15 @@ def render_appendix(registry):
             "revision. Their designation expresses the role proposed for them; it does not "
             "require a universal declaration of assent or agreement with the whole program. "
             "Freedom to disagree does not remove accountability for harm or legitimate commitments.",
-            "In this registry draft, the `safeguard` role identifies this foundational selection. "
+            "The `core` role identifies these foundational commitments. "
             "Each entry below makes that designation explicit alongside its other metadata. "
             "The [essay](../essay.md#a-proposed-foundational-core) explains the selection in Section 5.",
         ])
     role_labels = {
         "commitment": "Commitment", "working_premise": "Working premise",
         "hypothesis": "Hypothesis", "conceptual_framework": "Conceptual framework",
-        "safeguard": "Foundational core (safeguard)", "service_obligation": "Service obligation",
+        "core": "Foundational core", "safeguard": "Safeguard",
+        "service_obligation": "Service obligation",
     }
     for theme in registry["themes"]:
         paragraphs.append(f"## {theme['label']}")

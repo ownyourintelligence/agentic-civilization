@@ -124,7 +124,7 @@
       "kind": "normative",
       "roles": [
         "commitment",
-        "safeguard"
+        "core"
       ],
       "primaryTheme": "dignity-individuality",
       "themes": [
@@ -170,7 +170,7 @@
       "kind": "normative",
       "roles": [
         "commitment",
-        "safeguard"
+        "core"
       ],
       "primaryTheme": "dignity-individuality",
       "themes": [
@@ -482,7 +482,7 @@
       "kind": "normative",
       "roles": [
         "commitment",
-        "safeguard"
+        "core"
       ],
       "primaryTheme": "cooperation-differences",
       "themes": [
@@ -532,7 +532,7 @@
       "kind": "normative",
       "roles": [
         "commitment",
-        "safeguard"
+        "core"
       ],
       "primaryTheme": "cooperation-differences",
       "themes": [
@@ -721,7 +721,7 @@
       "kind": "normative",
       "roles": [
         "commitment",
-        "safeguard"
+        "core"
       ],
       "primaryTheme": "truth-correction",
       "themes": [
@@ -890,7 +890,7 @@
       "kind": "normative",
       "roles": [
         "commitment",
-        "safeguard"
+        "core"
       ],
       "primaryTheme": "fallibility-repair",
       "themes": [
@@ -1059,7 +1059,7 @@
       "kind": "normative",
       "roles": [
         "commitment",
-        "safeguard"
+        "core"
       ],
       "primaryTheme": "capabilities-power",
       "themes": [
@@ -1254,7 +1254,7 @@
       "text": "People should be able to direct the AI agents that act for them, and to accept, modify or decline any agreement those agents propose.",
       "kind": "normative",
       "roles": [
-        "commitment",
+        "safeguard",
         "service_obligation"
       ],
       "primaryTheme": "intelligence-cooperation",
@@ -1280,7 +1280,7 @@
       "text": "AI systems that mediate between people should help them understand one another and discover shared purposes, not steer them toward conclusions chosen by the system or those who control it.",
       "kind": "normative",
       "roles": [
-        "commitment",
+        "safeguard",
         "service_obligation"
       ],
       "primaryTheme": "intelligence-cooperation",

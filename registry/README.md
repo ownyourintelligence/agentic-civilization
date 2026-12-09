@@ -39,7 +39,7 @@ An AC identifier stays with its statement as topics and display order change. Al
 
 `registryVersion` identifies the collection snapshot. A released snapshot records the statement versions its readers considered. Preserve that history through repository commits and identifiable releases. Editorial tags and labels can be improved separately, with changes to meaning reflected in the statement version.
 
-The metadata distinguishes normative commitments, descriptive claims and the conceptual framework. Roles identify commitments, working premises, hypotheses, safeguards and service obligations. There are currently 31 normative, 21 descriptive and one conceptual statement. The `not_assessed` evidence status describes this registry's assessment work. Sources, reasoning, objections and counterexamples can be proposed with the relevant statement ID, version and context.
+The registry contains 31 normative statements, 21 descriptive statements and one conceptual statement. Of the normative statements, 29 are commitments. The `core` role marks the seven commitments proposed as foundations for peaceful coexistence and meaningful agency. AC-048 and AC-049 carry the `safeguard` and `service_obligation` roles because they specify duties of services acting for people. The `not_assessed` evidence status describes this registry's assessment work. Sources, reasoning, objections and counterexamples can be proposed with the relevant statement ID, version and context.
 
 ## Participation and stewardship
 

@@ -2,7 +2,7 @@
 
 Collection `draft-1` contains 53 statements.
 
-Each identifier stays attached to its statement as themes and reading orders change. Commitments express values. Working premises and hypotheses are descriptive claims open to examination. The conceptual framework organizes the dimensions of agency.
+Each identifier stays attached to its statement as themes and reading orders change. Commitments express values. Safeguards specify duties of services acting for people. Working premises and hypotheses are descriptive claims open to examination. The conceptual framework organizes the dimensions of agency.
 
 Participants can adopt, qualify, explore, disagree with or leave unanswered any statement. Each recorded response refers to its exact statement version and the participant's context. Assent is recorded only when the participant expressly gives it.
 
@@ -22,7 +22,7 @@ The following commitments form a proposed foundation for peaceful coexistence an
 
 These foundations are offered for independent consideration, qualification and revision. Their designation expresses the role proposed for them; it does not require a universal declaration of assent or agreement with the whole program. Freedom to disagree does not remove accountability for harm or legitimate commitments.
 
-In this registry draft, the `safeguard` role identifies this foundational selection. Each entry below makes that designation explicit alongside its other metadata. The [essay](../essay.md#a-proposed-foundational-core) explains the selection in Section 5.
+The `core` role identifies these foundational commitments. Each entry below makes that designation explicit alongside its other metadata. The [essay](../essay.md#a-proposed-foundational-core) explains the selection in Section 5.
 
 ## Dignity and individuality
 
@@ -34,7 +34,7 @@ Honor the dignity and individuality of every person.
 
 Every human being possesses inherent dignity, which is not contingent upon capability, productivity, belief, status, conformity or human weakness.
 
-*Commitment. Foundational core (safeguard). Version 1.*
+*Commitment. Foundational core. Version 1.*
 
 Topics — dignity, equal worth. Scope — people.
 
@@ -54,7 +54,7 @@ Topics — individuality, diversity. Scope — people, communities.
 
 No individual exists merely as an instrument for the purposes of another.
 
-*Commitment. Foundational core (safeguard). Version 1.*
+*Commitment. Foundational core. Version 1.*
 
 Topics — dignity, non-domination. Scope — people, institutions.
 
@@ -194,7 +194,7 @@ Cooperate across differences, with consent and respect.
 
 The exercise of agency should respect the legitimate agency of others.
 
-*Commitment. Foundational core (safeguard). Version 1.*
+*Commitment. Foundational core. Version 1.*
 
 Topics — agency, reciprocity. Scope — people, institutions.
 
@@ -214,7 +214,7 @@ Topics — flourishing, care, decision-making. Scope — people, institutions.
 
 Cooperation should respect consent, reciprocity and legitimate commitments.
 
-*Commitment. Foundational core (safeguard). Version 1.*
+*Commitment. Foundational core. Version 1.*
 
 Topics — consent, reciprocity, commitments. Scope — cooperative arrangements.
 
@@ -298,7 +298,7 @@ Seek truth and remain open to correction.
 
 Beliefs and decisions should remain open to correction through reason, evidence and experience.
 
-*Commitment. Foundational core (safeguard). Version 1.*
+*Commitment. Foundational core. Version 1.*
 
 Topics — correction, reason, evidence. Scope — people, institutions.
 
@@ -372,7 +372,7 @@ Meet human fallibility with compassion, accountability and repair.
 
 Individuals should have opportunities to learn from mistakes, repair harm and develop healthier patterns of behavior.
 
-*Commitment. Foundational core (safeguard). Version 1.*
+*Commitment. Foundational core. Version 1.*
 
 Topics — learning, repair, behavior change. Scope — people, institutions.
 
@@ -446,7 +446,7 @@ Topics — access, resources, capabilities. Scope — people, institutions.
 
 The exercise of power should be accompanied by accountability.
 
-*Commitment. Foundational core (safeguard). Version 1.*
+*Commitment. Foundational core. Version 1.*
 
 Topics — power, accountability. Scope — people, institutions.
 
@@ -530,7 +530,7 @@ Use intelligence to discover and enable worthwhile cooperation.
 
 People should be able to direct the AI agents that act for them, and to accept, modify or decline any agreement those agents propose.
 
-*Commitment. Service obligation. Version 1.*
+*Safeguard. Service obligation. Version 1.*
 
 Topics — human authority, consent, AI agents. Scope — AI agents, participating services.
 
@@ -540,7 +540,7 @@ Topics — human authority, consent, AI agents. Scope — AI agents, participati
 
 AI systems that mediate between people should help them understand one another and discover shared purposes, not steer them toward conclusions chosen by the system or those who control it.
 
-*Commitment. Service obligation. Version 1.*
+*Safeguard. Service obligation. Version 1.*
 
 Topics — AI mediation, shared purposes, informed choice. Scope — AI mediators, participating services.
 

@@ -468,13 +468,13 @@ Open questions include how to measure agency across contexts without reducing pe
 
 This appendix contains 53 statements arranged under seven themes. Each statement has a stable identifier and its own version. The themes provide a reading order that can change as the program develops.
 
-**Foundational core.** AC-001, AC-003, AC-016, AC-018, AC-026, AC-033 and AC-040 are the seven specific commitments proposed in Section 5 as a foundation for peaceful coexistence and meaningful agency. They are marked **foundational core** below and carry the `safeguard` role in the source registry. This designation is separate from the seven thematic groupings and does not imply universal agreement or participant assent.
+**Foundational core.** AC-001, AC-003, AC-016, AC-018, AC-026, AC-033 and AC-040 are the seven specific commitments proposed in Section 5 as a foundation for peaceful coexistence and meaningful agency. They are marked **foundational core** below and carry the `core` role in the source registry. This designation is separate from the seven thematic groupings and does not imply universal agreement or participant assent.
 
-Commitments express values. Working premises are descriptive claims used in the argument and open to examination. Hypotheses invite empirical inquiry. The conceptual framework identifies dimensions through which agency can be considered. Draft 1 contains 31 normative commitments, 21 descriptive statements and one conceptual statement.
+Commitments express values. Working premises are descriptive claims used in the argument and open to examination. Hypotheses invite empirical inquiry. The conceptual framework identifies dimensions through which agency can be considered. Draft 1 contains 29 normative commitments, two normative safeguards for people using AI services, 21 descriptive statements and one conceptual statement.
 
 Each statement below is version 1\. Participants can adopt, qualify, explore, disagree with or leave unanswered any statement. A recorded response belongs to the exact statement version and the context its author specifies. Assent is recorded only when the participant expressly gives it. This is the identified Draft 1 snapshot. A maintained repository should publish versioned statements, reasoning and evidence as the program develops.
 
-Identifiers carry no thematic or priority meaning. Kind distinguishes normative, descriptive and conceptual statements; role distinguishes commitments, working premises, hypotheses, safeguards and service obligations. Topic and scope tags below help readers find related questions across the seven themes. Tags can change without renumbering statements. These editorial descriptions do not imply participant assent or establish empirical support.
+Identifiers carry no thematic or priority meaning. Kind distinguishes normative, descriptive and conceptual statements. Roles mark foundational commitments, distinguish working premises from hypotheses, and identify safeguards that services owe the people they serve. Topic and scope tags below help readers find related questions across the seven themes. Tags can change without renumbering statements. These editorial descriptions do not imply participant assent or establish empirical support.
 
 AC-015 draws on Tim Forstrom and ALICE’s developmental-assistance proposal, which asks how assistance can strengthen the understanding and judgment people retain.
 
@@ -680,11 +680,11 @@ AC-047 **(Hypothesis) —** Broadly distributed governance of AI systems can inc
 
 ## Intelligence for cooperation
 
-AC-048 **(Commitment) —** People should be able to direct the AI agents that act for them, and to accept, modify or decline any agreement those agents propose.
+AC-048 **(Safeguard; service obligation) —** People should be able to direct the AI agents that act for them, and to accept, modify or decline any agreement those agents propose.
 
 *Topics — human authority, consent, AI agents. Scope — AI agents, participating services.*
 
-AC-049 **(Commitment) —** AI systems that mediate between people should help them understand one another and discover shared purposes, not steer them toward conclusions chosen by the system or those who control it.
+AC-049 **(Safeguard; service obligation) —** AI systems that mediate between people should help them understand one another and discover shared purposes, not steer them toward conclusions chosen by the system or those who control it.
 
 *Topics — AI mediation, shared purposes, informed choice. Scope — AI mediators, participating services.*
 
