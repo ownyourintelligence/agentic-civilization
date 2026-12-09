@@ -40,7 +40,7 @@ Our thesis is that sustained cooperation and eudaimonic flourishing can reinforc
 
 These principles express the purpose we hope to pursue together. The seven themes and twelve commitments in Section 5 offer more detail for reflection, discussion and practical use.
 
-We use the word agentic in two senses. AI agents can search, negotiate and act on someone's behalf. Human beings can form intentions, exercise judgment, make commitments and care for one another. The question is whether we can direct the first AI agents in ways that expand human agency, including our freedom to choose with whom, and for what purposes, we cooperate.
+We use the word agentic in two senses. Machine agents can search, negotiate and act on someone's behalf. Human beings can form intentions, exercise judgment, make commitments and care for one another. The question is whether we can direct the machine agents in ways that expand human agency, including our freedom to choose with whom, and for what purposes, we cooperate.
 
 ## Shared intentions: peace and prosperity
 
